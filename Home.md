@@ -5,6 +5,7 @@ _This project will be a recipe book desktop app. It is for anyone that likes to 
 ## Vision Statement
 _To create a light-weight Recipe App that can quickly and efficiently find any recipe, whether it is by name, ingredients, cultural origin, if it appeared in that cheap 1950's thriller, or anything._
 
+
 Project Members:
 * Bharti Yadav (Scrum Master)
 * Cody Lee (Product Owner, Repo Manager)

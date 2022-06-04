@@ -6,12 +6,12 @@ _This project will be a recipe book desktop app. It is for anyone that likes to 
 _To create a light-weight Recipe App that can quickly and efficiently find any recipe, whether it is by name, ingredients, cultural origin, if it appeared in that cheap 1950's thriller, or anything._
 
 
-Project Members:
+### Project Members:
 * Bharti Yadav (Scrum Master)
 * Cody Lee (Product Owner, Repo Manager)
 * Greg Murrell (Database Admin)
 
-Credits:
+### Credits:
 * Product Backlog by Bharti Yadav
 * Initial Mockup by Cody Lee
 * RecipeBook DB ERD by Greg Murrell

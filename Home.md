@@ -16,4 +16,4 @@ Credits:
 * Initial Mockup by Cody Lee
 * RecipeBook DB ERD by Greg Murrell
 
-All items peer-reviews alongside the author as a team prior to submission
+_All items peer-reviews alongside the author as a team prior to submission_

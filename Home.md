@@ -20,4 +20,4 @@ _All items peer-reviews alongside the author as a team prior to submission_
 
 
 
-[Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
+[Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0) | [Project Flyer](file:///D:/School/UWG/Year%202.1/Summer%202022/Project%20II/Course%20Project/Iterations/Iteration%200/RecipeBookFlyer3.pdf)

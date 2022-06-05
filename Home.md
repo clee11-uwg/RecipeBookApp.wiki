@@ -21,6 +21,6 @@ _All items peer-reviews alongside the author as a team prior to submission_
 
 
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
-#### [EERD](recipe_app_erd.pdf "EERD PDF")
-[Project Flyer](https://github.com/clee11-uwg/RecipeBookApp/files/8840621/RecipeBookFlyer3.pdf)
+#### [EERD](https://github.com/clee11-uwg/RecipeBookApp/files/8840622/recipe_app_erd.pdf)
+#### [Project Flyer](https://github.com/clee11-uwg/RecipeBookApp/files/8840621/RecipeBookFlyer3.pdf)
 

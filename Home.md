@@ -17,7 +17,7 @@ _To create a light-weight Recipe App that can quickly and efficiently find any r
 * RecipeBook DB ERD by Greg Murrell
 
 ### Tools:
-* Visual Studio with C#
+* C# with Visual Studio
 * MySQL Server
 
 ### Documents:

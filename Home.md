@@ -1,4 +1,4 @@
-# Recipe Book Product Wiki
+`# Recipe Book Product Wiki
 ## Product Overview
 _This project will be a recipe book desktop app. It is for anyone that likes to cook but has trouble organizing their respective recipes. It will allow users to manage recipes and view them in detail. Each recipe will consist of a name, a picture of the final product (optional), a brief description, ingredients, serving sizes, difficulty level, and the steps to make the dish. Each recipe can have many categories, such as diet type (low carb, high protein, keto, etc), ethnic cuisine type (Latin food, Italian, Greek, etc), and others. There will be a filter(s) on the recipe list page to allow the user to filter based on ethnic cuisine type, diet type, etc. Registered users may also create or edit any of their own recipes. They may not edit recipes that they did not create themselves._
 
@@ -22,3 +22,5 @@ _All items peer-reviews alongside the author as a team prior to submission_
 
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
 #### [EERD](recipe_app_erd.pdf "EERD PDF")
+[Project Flyer](https://github.com/clee11-uwg/RecipeBookApp/files/8840621/RecipeBookFlyer3.pdf)
+

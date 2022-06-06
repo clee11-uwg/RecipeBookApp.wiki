@@ -22,7 +22,7 @@ _To create a light-weight Recipe App that can quickly and efficiently find any r
 
 ### Documents:
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
-#### [EERD](https://user-images.githubusercontent.com/68442012/172067570-ab48b008-e98d-43ea-9b02-e8c1eda645d9.png)
+#### [EERD](https://user-images.githubusercontent.com/68442012/172078108-66069a27-235a-459c-be5e-3daed5b42f2e.png)
 #### [Project Flyer](https://github.com/clee11-uwg/RecipeBookApp/files/8840621/RecipeBookFlyer3.pdf)
 
 _All items peer-reviews alongside the author as a team prior to submission_

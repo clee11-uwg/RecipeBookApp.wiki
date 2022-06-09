@@ -22,9 +22,9 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 
 ### Goals:
 * Iteration 1
-- Create database
-- Connect the database to the application
-- Display a list of recipes from the database
+-* Create database
+-- Connect the database to the application
+- - Display a list of recipes from the database
 - Once a recipe is clicked on, display that recipe's details
 
 ### Documents:

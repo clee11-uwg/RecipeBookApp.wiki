@@ -20,6 +20,13 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 * C# with Visual Studio
 * MySQL Server
 
+### Goals:
+* Iteration 1
+** Create database
+** Connect the database to the application
+** Display a list of recipes from the database
+** Once a recipe is clicked on, display that recipe's details
+
 ### Documents:
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
 #### [EERD](https://user-images.githubusercontent.com/68442012/172078108-66069a27-235a-459c-be5e-3daed5b42f2e.png)

@@ -18,7 +18,7 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 
 ### Tools:
 * C# with Visual Studio
-* MySQL Server
+* SQLite
 
 ### Goals:
 * Iteration 1

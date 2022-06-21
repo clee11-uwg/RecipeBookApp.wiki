@@ -27,6 +27,12 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
         * Connect the database to the application
         * Display a list of recipes from the database
         * Once a recipe is clicked on, display that recipe's details
+* Iteration 2
+    * The overall goal is to display recipe details of a recipe when it is clicked on, search for a recipe by name (at least), and filter list of recipes based on allergens. We accomplish this by doing the following:
+        * Once a recipe is clicked on, display that recipe's details (cookware, instruction, ingredients)
+        * Adding text box and button to GUI
+        * Having the DAL search the database for the input from the user via the search text box
+        * Add a dropdown of different allergens to stay away from and update the recipe list that dont have the selected allergen
 
 ### Documents:
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)

@@ -5,13 +5,16 @@
     * Having the DAL search the database for the input from the user via the search text box
     * Add a dropdown of different allergens to stay away from and update the recipe list that dont have the selected allergen
     * Set up a testing framework such as Moq and unit test the methods from the model and controller classes
+
 ## Completed Items
 * See the steps required for each recipe (User Story 12)
 * View a complete list of ingredients for each recipe (User Story 9)
 * View a complete list of cookware for each recipe (User Story 16)
 * View what allergens a recipe might have (User Story 18)
 * See the recipes broken into various categories (User Story 4)
+
 ## Test report
+* Coming soon...
 
 ## Iteration 3 Scope Statement
 * The scope for iteration 3 would be to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user)

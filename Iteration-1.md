@@ -4,12 +4,15 @@
     * Connect the database to the application
     * Display a list of recipes from the database
     * Once a recipe is clicked on, display that recipe's details
+
 ## Completed Items
 * Know the approximate time required to prepare each meal (User Story 7)
 * View an overall list of recipes (User Story 14)
 * Have a clean user interface (User Story 15)
 * View an image of the completed meal (User Story 17)
+
 ## Test report
+* Coming soon...
 
 ## Iteration 2 Scope Statement
 * The scope for iteration 2 would be to get the recipe details screen up and running with displaying the ingredients, steps, and utensils needed for each recipe and to get the filtering and searching features enabled and displaying expected results.

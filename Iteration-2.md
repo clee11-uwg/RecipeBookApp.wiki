@@ -24,3 +24,4 @@
 * Admins can edit any recipes no matter who created them and they may also delete any recipe
 * Admins maintain (ie add, edit, or delete) any basic registered user
 * Registered users may save their favorite recipes and view that list
+* Create test cases for both types of users (make sure they can add, edit, and delete what they are supposed to)

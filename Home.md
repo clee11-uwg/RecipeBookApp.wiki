@@ -20,13 +20,7 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 * C# with Visual Studio
 * SQLite
 
-### Goals:
-* Iteration 1
-    * The overall goal is to display a list of recipes, and their respective details when selected, from the database. We accomplish this by doing the following:
-        * Create database
-        * Connect the database to the application
-        * Display a list of recipes from the database
-        * Once a recipe is clicked on, display that recipe's details
+
 * Iteration 2
     * The overall goal is to display recipe details of a recipe when it is clicked on, search for a recipe by name (at least), and filter list of recipes based on allergens. We accomplish this by doing the following:
         * Once a recipe is clicked on, display that recipe's details (cookware, instruction, ingredients)

@@ -6,31 +6,31 @@ _This project will be a recipe book desktop Windows application. It is for anyon
 _To create a Recipe App for Windows that can quickly and efficiently find any recipe, whether it is by name, ingredients, cultural origin, allergens, nutrition, kitchenware, etc., etc._
 
 
-## Project Members:
+## Project Members
 * Bharti Yadav (Scrum Master)
 * Cody Lee (Product Owner, Repo Manager)
 * Greg Murrell (Database Admin)
 
-## Credits:
+## Credits
 * Product Backlog by Bharti Yadav
 * Initial Mockup by Cody Lee
 * RecipeBook DB ERD by Greg Murrell
 
-## Tools:
+## Tools
 * C# with Visual Studio
 * SQLite
 
-## Executable:
+## Executable
 * The executable is in the Release folder within the 'Executable folder' zip
 
-## Iteration Deliverables:
+## Iteration Deliverables
 * As stated above, the executable will be in the Release folder within the 'Executable folder' zip
 * The summary of completed items will be listed within each iteration's wiki page
 * The test report will be displayed within each iteration's wiki page
 * The statement scope for the next iteration will be displayed within each iteration's wiki page
 * The initial issues to be worked for the next iteration will be listed within each iteration's wiki page
 
-## Documents:
+## Documents
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
 #### [EERD](https://user-images.githubusercontent.com/68442012/176788321-293ca6ed-f499-4188-895c-fc9f62326f3b.png)
 #### [Project Flyer](https://github.com/clee11-uwg/RecipeBookApp/files/8855895/RecipeBookFlyer.pdf)

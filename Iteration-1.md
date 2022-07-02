@@ -15,3 +15,9 @@
 * The scope for iteration 2 would be to get the recipe details screen up and running with displaying the ingredients, steps, and utensils needed for each recipe and to get the filtering and searching features enabled and displaying expected results.
 
 ## Initial issues for Iteration 2
+* Display that recipe's details (cookware, instruction, ingredients)
+* Adding text box and button to GUI for searching
+* Add comboboxes for the various filtering options (allergen, Ethnic origin, etc)
+* Add appropriate DALs, controllers, and models and corresponding methods necessary to retrieve desired information from search box
+* Add appropriate DALs, controllers, and models and corresponding methods necessary to retrieve desired information from filter comboboxes
+* Add appropriate DALs, controllers, and models and corresponding methods necessary to retrieve desired information for a recipe's details

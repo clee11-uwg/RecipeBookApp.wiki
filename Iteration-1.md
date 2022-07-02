@@ -12,5 +12,6 @@
 ## Test report
 
 ## Iteration 2 Scope Statement
+* The scope for iteration 2 would be to get the recipe details screen up and running with displaying the ingredients, steps, and utensils needed for each recipe and to get the filtering and searching features enabled and displaying expected results.
 
 ## Initial issues for Iteration 2

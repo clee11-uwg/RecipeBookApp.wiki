@@ -14,8 +14,8 @@
 * See the recipes broken into various categories (User Story 4)
 
 ## Filtering Logic
-* A user may filter out allergens, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen in them
-* All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is (this may be changing)
+* A user may filter out allergens and food types, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen or food type in them
+* All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is
 
 ## Test Report
 * Coming soon...

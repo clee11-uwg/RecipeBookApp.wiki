@@ -20,6 +20,9 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 * C# with Visual Studio
 * SQLite
 
+### Notes:
+* The executable is in the Release folder within the 'Executable folder' zip
+
 ### Documents:
 #### [Product-Backlog](https://docs.google.com/spreadsheets/d/1mhpyOU0aKvrqr6cty0KLnjbOrKd98HMIrLbshP_MCUM/edit#gid=0)
 #### [EERD](https://user-images.githubusercontent.com/68442012/176788321-293ca6ed-f499-4188-895c-fc9f62326f3b.png)

@@ -13,13 +13,13 @@
 * View what allergens a recipe might have (User Story 18)
 * See the recipes broken into various categories (User Story 4)
 
-## Test report
+## Test Report
 * Coming soon...
 
 ## Iteration 3 Scope Statement
 * The scope for iteration 3 would be to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user)
 
-## Initial issues for Iteration 3
+## Initial Issues for Iteration 3
 * Create necessary tables for users (thinking one User table with type column to determine if admin or basic registered user)
 * Create model, controller, and DAL for User
 * Allow both kinds of users (admin, basic) to create recipes

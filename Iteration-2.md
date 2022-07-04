@@ -13,6 +13,11 @@
 * View what allergens a recipe might have (User Story 18)
 * See the recipes broken into various categories (User Story 4)
 
+## Credits
+* Bharti - Filtering UI
+* Cody - Recipe Details UI
+* Greg - Model, Controller, DAL logic for filtering and recipes details features
+
 ## Filtering Logic
 * A user may filter out allergens and food types, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen or food type in them
 * All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is

@@ -11,6 +11,11 @@
 * Have a clean user interface (User Story 15)
 * View an image of the completed meal (User Story 17)
 
+## Credits
+* Bharti - Model and Controller logic
+* Cody - GUI
+* Greg - DAL and DB
+
 ## Test Report
 * Coming soon...
 

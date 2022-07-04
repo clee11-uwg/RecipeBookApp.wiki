@@ -18,7 +18,7 @@
 * All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is
 
 ## Test Report
-* Coming soon...
+* [GUI Test Report](https://docs.google.com/spreadsheets/d/1mAb12_6sp9qDJ-v6Dv83f67YNLu2_drIUASQPFGSGlg/edit?usp=sharing)
 
 ## Iteration 3 Scope Statement
 * The scope for iteration 3 would be to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user)

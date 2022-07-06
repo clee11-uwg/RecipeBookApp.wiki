@@ -21,7 +21,8 @@ _To create a Recipe App for Windows that can quickly and efficiently find any re
 * SQLite
 
 ## Executable
-* The executable is in the Release folder within the 'Executable folder' zip
+* The executable is in the Release folder within the 'Executable folder' zip -
+https://github.com/clee11-uwg/RecipeBookApp/blob/master/Executable%20folder.zip
 
 ## Iteration Deliverables
 * As stated above, the executable will be in the Release folder within the 'Executable folder' zip

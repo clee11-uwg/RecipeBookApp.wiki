@@ -1,5 +1,5 @@
 ## Goals
-* The scope for iteration 3 would be to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user). We accomplish this by doing the following:
+* The scope for iteration 3 is to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user). We accomplish this by doing the following:
     * Create necessary tables for users (thinking one User table with type column to determine if admin or basic registered user)
     * Create model, controller, and DAL for User
     * Allow both kinds of users (admin, basic) to create recipes

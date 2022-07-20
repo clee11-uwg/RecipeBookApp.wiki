@@ -14,11 +14,12 @@
 * See if a recipe is vegetarian or not (User Story 19)
 * Edit my own recipes (User Story 3)
 * Create, update, and delete recipes (User Story 1)
+* Save, remove, and view my favorite recipes (User Story 8)
 
-## Credits (who is handling favorites?)
-* Bharti - Add Recipe UI, Login UI, Register User UI, Change Password
-* Cody - Update Recipe UI, Delete Recipe UI, documentation
-* Greg - Model, Controller, DAL logic for adding recipe, adding user, update recipe, and delete recipe
+## Credits
+* Bharti - Add Recipe UI, Login UI, Register User UI, Change Password, User Favorites UI
+* Cody - Update Recipe UI, Delete Recipe UI, , Add Recipe to Favorites UI, Remove Recipe From Favorites UI, documentation
+* Greg - Model, Controller, DAL logic for adding recipe, adding user, add favorite recipe, remove favorite recipe, retrieve favorite recipes, update recipe, and delete recipe
 
 ## Filtering Logic
 * A user may filter out allergens, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen or food type in them
@@ -32,8 +33,8 @@
 
 ## Next 3 Features
 * Filtering after searching
-* Adding user favorites?
 * Have registered users add ingredients to a shopping list
+* Admins to add, update, and remove any registered user
 
 ## Notes
 * Add recipe and update recipe took longer than expected as we kept running into issues the more we tested each

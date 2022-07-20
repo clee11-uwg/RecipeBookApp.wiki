@@ -16,7 +16,7 @@
 * Create, update, and delete recipes (User Story 1)
 
 ## Credits (who is handling favorites?)
-* Bharti - Add Recipe UI, Login UI, Register User UI
+* Bharti - Add Recipe UI, Login UI, Register User UI, Change Password
 * Cody - Update Recipe UI, Delete Recipe UI, documentation
 * Greg - Model, Controller, DAL logic for adding recipe, adding user, update recipe, and delete recipe
 

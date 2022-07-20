@@ -1,1 +1,35 @@
-z
+## Goals
+* The scope for iteration 3 would be to get login functionality incorporated into the app and have certain features available depending on the type of user logged in (admin, basic registered user). We accomplish this by doing the following:
+    * Create necessary tables for users (thinking one User table with type column to determine if admin or basic registered user)
+    * Create model, controller, and DAL for User
+    * Allow both kinds of users (admin, basic) to create recipes
+    * Basic registered users can only edit and delete the recipes that they created
+    * Admins can edit any recipes no matter who created them and they may also delete any recipe
+    * Admins maintain (ie add, edit, or delete) any basic registered user
+    * Registered users may save their favorite recipes and view that list
+    * Create test cases for both types of users (make sure they can add, edit, and delete what they are supposed to)
+
+## Completed Items
+* See the calorie count for each recipe (User Story 6)
+* See if a recipe is vegetarian or not (User Story 19)
+* Edit my own recipes (User Story 3)
+* Create, update, and delete recipes (User Story 1)
+
+## Credits (who is handling favorites?)
+* Bharti - Add Recipe UI, Login UI, Register User UI
+* Cody - Update Recipe UI, Delete Recipe UI, documentation
+* Greg - Model, Controller, DAL logic for adding recipe, adding user, update recipe, and delete recipe
+
+## Filtering Logic
+* A user may filter out allergens, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen or food type in them
+* All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is
+
+## Test Report
+* [Iteration 3 Test Report](https://docs.google.com/spreadsheets/d/1ER5pNTJ_ZcPJ97L_8BZ-1KnNvl8y-NkDFvQPYZuJeRE/edit?usp=sharing)
+
+## Next Iteration Scope Statement?
+* 
+
+## Remaining Known Issues
+*
+

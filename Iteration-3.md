@@ -30,6 +30,8 @@
 ## Next Iteration Scope Statement?
 * 
 
-## Remaining Known Issues
-*
+## Next Features
+* Filtering after searching
+* Adding user favorites?
+* Have registered users add ingredients to a shopping list
 

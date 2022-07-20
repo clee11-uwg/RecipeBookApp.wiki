@@ -40,7 +40,7 @@
 * [Iteration 3 Test Report](https://docs.google.com/spreadsheets/d/1ER5pNTJ_ZcPJ97L_8BZ-1KnNvl8y-NkDFvQPYZuJeRE/edit?usp=sharing)
 
 ## Known Bugs
-* 
+* Filtering is off. Will test further
 
 ## Next 3 Features
 * Filtering after searching

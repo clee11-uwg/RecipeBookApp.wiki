@@ -21,6 +21,17 @@
 * Cody - Update Recipe UI, Delete Recipe UI, , Add Recipe to Favorites UI, Remove Recipe From Favorites UI, documentation
 * Greg - Model, Controller, DAL logic for adding recipe, adding user, add favorite recipe, remove favorite recipe, retrieve favorite recipes, update recipe, and delete recipe
 
+## Login Information (username = password)
+* admin = admin (Admin)
+* greg = databaseadmin (Admin)
+* cody = repomanager (Admin)
+* bharti = scrummaster (Admin)
+* duane = professor
+* joe = bob
+* jill = jack
+* leroy = jenkins
+* test = test
+
 ## Filtering Logic
 * A user may filter out allergens, meaning when they select an allergen from the dropdown, they will only see recipes that don't have that allergen or food type in them
 * All other filter options are a filtering-in, meaning that whatever the user selects for the other dropdown, they will see the recipes that include whatever their selection is

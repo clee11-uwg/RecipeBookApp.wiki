@@ -35,3 +35,6 @@
 * Adding user favorites?
 * Have registered users add ingredients to a shopping list
 
+## Notes
+* Add recipe and update recipe took longer than expected as we kept running into issues the more we tested each
+

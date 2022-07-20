@@ -40,7 +40,9 @@
 * [Iteration 3 Test Report](https://docs.google.com/spreadsheets/d/1ER5pNTJ_ZcPJ97L_8BZ-1KnNvl8y-NkDFvQPYZuJeRE/edit?usp=sharing)
 
 ## Known Bugs
-* Filtering is off. Will test further
+* When filtering by either meal type, ingredients, or ethnicity, it displays all of the recipes that do not have that selected filter. For instance, if I filter by Dessert meal type, it will display all the recipes that are not desserts or that may have more than one meal type. 
+* To piggy back off of that, when a recipe has more than one meal type, that recipe is not properly filtered. As a combined example, if we have 2 recipes where one has Dessert and Snack as meal types and the other as just Dessert, and we filter by Dessert meal type, the former will be shown still even though one of it's meal types is Dessert and the later will be excluded (which is circling back to the first bug above). 
+* The expected results are when we have 2 recipes where one has Dessert and Snack as meal types and the other as just Dessert, and we filter by Dessert meal type, both recipes should be displayed.
 
 ## Next 3 Features
 * Filtering after searching
